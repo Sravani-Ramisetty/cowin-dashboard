@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #161625;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+.cowin-dashboard-container {
+  width: 80%;
+  max-width: 1100px;
+  padding-top: 50px;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+.logo {
+  width: 40px;
+  height: 40px;
+}
+.logo-heading {
+  color: #2cc6c6;
+  font-family: 'Roboto';
+  font-size: 24px;
+  margin-left: 10px;
+}
+.main-heading {
+  color: #cbd5e1;
+  font-family: 'Roboto';
+  font-size: 32px;
+}
+.loading-view, .failure-view {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+}
+.failure-image {
+  width: 50%;
+}
+.failure-text {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 24px;
+}
